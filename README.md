@@ -1,5 +1,7 @@
 # CDCNSA — Crop Disease Classification and Severity Analysis
 
+**[Try it live](https://cdcnsa.streamlit.app)** (if the app is asleep, press the button to wake it and wait a moment)
+
 CDCNSA is a crop-health assistant for farmers and agriculture users in Pakistan.
 It analyzes crop images, identifies possible diseases, estimates severity when
 available, and provides practical guidance in English and Urdu.
